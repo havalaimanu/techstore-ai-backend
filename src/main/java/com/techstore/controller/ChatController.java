@@ -6,7 +6,10 @@ import com.techstore.service.ChatService;
 
 @RestController
 @RequestMapping("/api/chat")
-@CrossOrigin(origins = "http://localhost:5173")
+@CrossOrigin(origins = {
+	    "http://localhost:5173",
+	    "https://techstore-vercel-green.vercel.app"
+	})
 public class ChatController {
 
     private final ChatService chatService;
